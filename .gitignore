@@ -1,0 +1,35 @@
+/target
+/.tmp
+build_rs_cov.profraw
+TODO
+*gitignore_*
+*_gitignore*
+!gitignore_tests.rs
+!gitignore_tests.toml
+!gitignore_tests.go
+!src/scanner/gitignore_tests
+!gitignore_tests*
+
+*local.json
+.sloc-guard-*.json
+# === Secrets & credentials (auto-added by batch manager) ===
+.env
+*.env
+*.env.*
+.env.local
+.env.production
+.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+service-account*.json
+terraform.tfvars
+terraform.tfvars.json
+.kubeconfig
+kubeconfig
+# === End secrets ===
